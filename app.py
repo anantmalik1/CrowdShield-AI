@@ -8,7 +8,24 @@ import gradio as gr
 import uvicorn
 from starlette.routing import Mount
 
+try:
+    import spaces
+except ImportError:  # Local CPU fallback when running outside Hugging Face ZeroGPU
+    class _DummySpaces:
+        @staticmethod
+        def GPU(fn=None, **_kwargs):
+            return fn if fn is not None else (lambda f: f)
+
+    spaces = _DummySpaces()
+
 from src.api.main import app as fastapi_app
+
+
+@spaces.GPU
+def _zerogpu_health_probe() -> str:
+    """Register a @spaces.GPU endpoint so Hugging Face ZeroGPU Spaces boot cleanly."""
+    return "CrowdShield AI ZeroGPU node ready"
+
 
 with gr.Blocks(title="CrowdShield AI — Tactical Command Center") as demo:
     gr.Markdown(
@@ -22,6 +39,9 @@ with gr.Blocks(title="CrowdShield AI — Tactical Command Center") as demo:
         "Open 3D Tactical HUD (/)"
         "</a></div>"
     )
+    probe_btn = gr.Button("Verify ZeroGPU Node", visible=False)
+    probe_out = gr.Textbox(visible=False)
+    probe_btn.click(fn=_zerogpu_health_probe, outputs=probe_out)
 
 app = gr.mount_gradio_app(fastapi_app, demo, path="/gradio", ssr_mode=False)
 
