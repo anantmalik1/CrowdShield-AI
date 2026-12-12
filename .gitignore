@@ -1,0 +1,24 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment Secrets (Never push API keys)
+.env
+
+# Frontend Dependencies (frontend/dist/ is tracked for Hugging Face Spaces)
+frontend/node_modules/
+
+# Large Model Weights & Generated Incidents
+*.pt
+*.onnx
+incidents/*.jpg
+sample_data/*.mp4
+*.db
+*.sqlite3
+data/snapshots/*.jpg
+data/*.db
+
+data/uploads/*
+*.mp4

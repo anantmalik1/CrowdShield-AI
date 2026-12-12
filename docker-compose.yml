@@ -1,0 +1,32 @@
+services:
+  crowdshield-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crowdshield-ai
+    restart: unless-stopped
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    environment:
+      - CROWDSHIELD_CONFIG=configs/config.yaml
+    volumes:
+      - ./configs:/app/configs
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./sample_data:/app/sample_data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7860/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    # Uncomment for NVIDIA GPU inference with nvidia-container-toolkit:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]

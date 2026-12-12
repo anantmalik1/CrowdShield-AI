@@ -1,0 +1,263 @@
+system:
+  name: "CrowdShield AI"
+  version: "1.0.0"
+  environment: "production"
+  log_level: "INFO"
+
+cameras:
+  - id: "cam_01"
+    name: "Central Concourse Gate A"
+    location: "Terminal 1 • North Platform"
+    source: "sample_data/demo_crowd.mp4"
+    fallback_synthetic: true
+    enabled: true
+    loop: true
+    fps_target: 15
+    resolution: [960, 540]
+    pixels_per_meter: 26.0
+    zones:
+      - id: "zone_bottleneck"
+        name: "Platform Turnstile Bottleneck"
+        mode: "normalized"
+        polygon:
+          - [0.32, 0.30]
+          - [0.68, 0.30]
+          - [0.74, 0.86]
+          - [0.26, 0.86]
+        area_sqm: 22.0
+        capacity: 55
+        warning_density: 2.0
+        critical_density: 3.8
+      - id: "zone_west_entry"
+        name: "West Entry Corridor"
+        mode: "normalized"
+        polygon:
+          - [0.04, 0.22]
+          - [0.32, 0.30]
+          - [0.26, 0.86]
+          - [0.04, 0.86]
+        area_sqm: 28.0
+        capacity: 70
+        warning_density: 2.0
+        critical_density: 3.8
+      - id: "zone_east_escalator"
+        name: "East Escalator Approach"
+        mode: "normalized"
+        polygon:
+          - [0.68, 0.30]
+          - [0.96, 0.22]
+          - [0.96, 0.86]
+          - [0.74, 0.86]
+        area_sqm: 26.0
+        capacity: 65
+        warning_density: 2.0
+        critical_density: 3.8
+
+  - id: "cam_02"
+    name: "Stadium South Gate 4"
+    location: "Sector B • Main Concourse"
+    source: "synthetic://stadium_gate"
+    fallback_synthetic: true
+    enabled: true
+    loop: true
+    fps_target: 12
+    resolution: [960, 540]
+    pixels_per_meter: 24.0
+    zones:
+      - id: "zone_gate_funnel"
+        name: "Security Funnel Checkpoint"
+        mode: "normalized"
+        polygon:
+          - [0.28, 0.25]
+          - [0.72, 0.25]
+          - [0.64, 0.88]
+          - [0.36, 0.88]
+        area_sqm: 25.0
+        capacity: 65
+        warning_density: 2.0
+        critical_density: 3.8
+      - id: "zone_plaza_outer"
+        name: "Outer Plaza Apron"
+        mode: "normalized"
+        polygon:
+          - [0.05, 0.18]
+          - [0.28, 0.25]
+          - [0.36, 0.88]
+          - [0.05, 0.88]
+        area_sqm: 34.0
+        capacity: 85
+        warning_density: 1.8
+        critical_density: 3.5
+
+  - id: "cam_03"
+    name: "North Platform Overbridge"
+    location: "Concourse Level 2 • Bridge West"
+    source: "synthetic://overbridge"
+    fallback_synthetic: true
+    enabled: true
+    loop: true
+    fps_target: 12
+    resolution: [960, 540]
+    pixels_per_meter: 25.0
+    zones:
+      - id: "zone_bridge_span"
+        name: "Overbridge Central Span"
+        mode: "normalized"
+        polygon:
+          - [0.24, 0.28]
+          - [0.72, 0.28]
+          - [0.76, 0.85]
+          - [0.20, 0.85]
+        area_sqm: 24.0
+        capacity: 60
+        warning_density: 2.0
+        critical_density: 3.8
+      - id: "zone_stairs_landing"
+        name: "North Staircase Landing"
+        mode: "normalized"
+        polygon:
+          - [0.72, 0.24]
+          - [0.96, 0.24]
+          - [0.96, 0.86]
+          - [0.76, 0.85]
+        area_sqm: 20.0
+        capacity: 48
+        warning_density: 2.0
+        critical_density: 3.6
+
+  - id: "cam_04"
+    name: "Main Exit Funnel B"
+    location: "Terminal 1 • South Concourse Exit"
+    source: "synthetic://exit_funnel"
+    fallback_synthetic: true
+    enabled: true
+    loop: true
+    fps_target: 12
+    resolution: [960, 540]
+    pixels_per_meter: 25.0
+    zones:
+      - id: "zone_exit_choke"
+        name: "Exit Turnstile Funnel B"
+        mode: "normalized"
+        polygon:
+          - [0.30, 0.26]
+          - [0.70, 0.26]
+          - [0.64, 0.88]
+          - [0.36, 0.88]
+        area_sqm: 21.0
+        capacity: 52
+        warning_density: 2.0
+        critical_density: 3.8
+      - id: "zone_apron_spill"
+        name: "Outer Dispersal Apron"
+        mode: "normalized"
+        polygon:
+          - [0.04, 0.22]
+          - [0.30, 0.26]
+          - [0.36, 0.88]
+          - [0.04, 0.88]
+        area_sqm: 30.0
+        capacity: 75
+        warning_density: 1.9
+        critical_density: 3.6
+
+vision:
+  detector:
+    backend: "auto" # auto | onnx | ultralytics | hog
+    weights_path: "models/yolo11n.pt"
+    onnx_path: "models/yolo11n.onnx"
+    confidence_threshold: 0.35
+    iou_threshold: 0.45
+    imgsz: 416
+    frame_skip: 2
+    device: "auto"
+    person_class_id: 0
+  tracker:
+    track_high_thresh: 0.45
+    track_low_thresh: 0.15
+    new_track_thresh: 0.45
+    track_buffer: 30
+    match_thresh: 0.78
+    max_trajectory_len: 24
+  motion:
+    flow_scale: 0.35
+    pyr_scale: 0.5
+    levels: 3
+    winsize: 15
+    iterations: 3
+    poly_n: 5
+    poly_sigma: 1.2
+    min_flow_magnitude: 0.45
+    entropy_bins: 16
+    baseline_window: 60
+    velocity_spike_sigma: 2.2
+    camera_shake_uniformity: 0.88
+    camera_shake_min_mag: 2.5
+  heatmap:
+    gaussian_sigma: 24.0
+    temporal_decay: 0.72
+    alpha: 0.52
+    colormap: "turbo" # turbo | inferno | jet
+    draw_heatmap: true
+    draw_flow_vectors: true
+    vector_step: 26
+    draw_tracks: true
+    draw_zones: true
+    draw_hud: false
+
+risk_engine:
+  window_seconds: 15.0
+  ema_alpha: 0.35
+  weights:
+    density: 0.30
+    entropy: 0.25
+    velocity_spike: 0.20
+    compression: 0.15
+    zone_pressure: 0.10
+  thresholds:
+    low: 25.0
+    elevated: 50.0
+    high: 70.0
+    critical: 85.0
+  suppression:
+    min_persistence_frames: 6
+    min_persistence_seconds: 2.0
+    min_people_for_turbulence: 5
+    hysteresis_drop: 6.0
+    suppress_camera_shake: true
+  forecast:
+    trend_window_seconds: 30.0
+    horizon_minutes: 3.0
+    early_warning_ttc_minutes: 5.0
+
+alerts:
+  enabled: true
+  min_severity: "HIGH"
+  cooldown_seconds: 120
+  escalation_cooldown_seconds: 30
+  snapshot_dir: "data/snapshots"
+  telegram:
+    enabled: true
+    bot_token_env: "TELEGRAM_BOT_TOKEN"
+    chat_id_env: "TELEGRAM_CHAT_ID"
+  twilio:
+    enabled: true
+    channel: "whatsapp" # whatsapp | sms
+    account_sid_env: "TWILIO_ACCOUNT_SID"
+    auth_token_env: "TWILIO_AUTH_TOKEN"
+    from_number_env: "TWILIO_FROM_NUMBER"
+    to_numbers_env: "TWILIO_TO_NUMBERS"
+    public_media_base_url_env: "PUBLIC_MEDIA_BASE_URL"
+
+database:
+  path: "data/crowdshield.db"
+  telemetry_interval_seconds: 1.0
+  retention_days: 30
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  ws_fps: 15
+  jpeg_quality: 82
+  cors_origins:
+    - "*"
