@@ -22,3 +22,8 @@ data/*.db
 
 data/uploads/*
 *.mp4
+!docs/
+!docs/*.mp4
+
+data/*.db*
+*.db*

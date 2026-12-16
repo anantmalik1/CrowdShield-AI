@@ -1,120 +1,122 @@
----
-title: CrowdShield AI
-emoji: 🛡️
-colorFrom: blue
-colorTo: red
-sdk: gradio
-sdk_version: 6.33.0
-app_file: app.py
-pinned: false
----
-
-# CrowdShield AI: Real-Time Crowd Dynamics, Stampede Early-Warning & Automated Alert System
-
 <div align="center">
 
-**Predictive Computer Vision Safety Engine for Railway Stations, Stadiums & Mass Gatherings**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0891b2,100:dc2626&height=230&section=header&text=CrowdShield%20AI&fontSize=56&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=3D%20Spatial%20Digital%20Twin%20%26%20Stampede%20Command%20Center&descAlignY=58&descSize=20" width="100%" alt="CrowdShield AI — 3D Spatial Digital Twin & Stampede Command Center" />
 
-*Analyzes spatial crowd density, Farneback dense optical flow velocity spikes, directional Shannon entropy (turbulence), and radial compression divergence to predict stampede hazards **2–5 minutes ahead** and dispatch annotated multi-channel alerts automatically.*
+<a href="https://github.com/anantmalik1/CrowdShield-AI">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=44&lines=Real-Time+YOLOv11+(ONNX)+Multi-Camera+Crowd+Detection;2-5+Min+Predictive+Stampede+Early-Warning+%26+TTC+Engine;Interactive+Three.js+3D+Holographic+Digital+Twin+HUD;Automated+Telegram+%26+Incident+PDF+Tactical+Dispatch" alt="CrowdShield AI Capabilities" />
+</a>
+
+<br/>
+
+![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![YOLOv11 ONNX](https://img.shields.io/badge/YOLOv11-ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=050811)
+![Three.js](https://img.shields.io/badge/Three.js-R3F_3D_HUD-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-Live_Stream-06B6D4?style=for-the-badge&logo=socketdotio&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-WAL_Audit-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-7860_Container-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram-Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+<p align="center">
+  <strong>Predictive Spatial Crowd Intelligence for Railway Concourses, Stadiums &amp; High-Density Transit Chokepoints</strong><br/>
+  Fuses shared CPU-optimized YOLOv11n ONNX + ByteTrack tracking, Farneback dense optical flow physics, fallen-person collapse detection, a Three.js holographic 3D Digital Twin, AI tactical recommendations, and automated multi-channel alerting into one real-time Security Command Center.
+</p>
 
 </div>
 
 ---
 
-## Key Capabilities
+## 🎥 Live System Walkthrough
 
-- **Multi-Stream Concurrent Ingestion (`src/ingestion/stream_reader.py`)**: Multi-threaded RTSP / local MP4 / webcam / synthetic concourse reader with drop-oldest bounded queues (`maxsize=2`), automatic exponential-backoff RTSP reconnection, and zero-stall pacing.
-- **YOLOv11 + ByteTrack Multi-Object Tracking (`src/vision/detector.py`)**:
-  - Automatic backend selection: **ONNX Runtime** (`yolo11n.onnx` with CUDA/CPU execution providers) → **Ultralytics YOLOv11** (`yolo11n.pt`) → **MOG2 + HOG CPU fallback** when weights are not yet present.
-  - Built-in two-stage **Kalman Filter + Hungarian ByteTrack** implementation recovering occluded pedestrians across low-confidence detection bands and tracking individual velocity & trajectory trails.
-- **Dense Optical Flow & Turbulence Physics (`src/vision/motion_analyzer.py`)**:
-  - **Farneback Dense Optical Flow** calibrated to meters/second (`pixels_per_meter`).
-  - **Directional Angular Entropy ($H \in [0, 1]$)**: Normalized 16-bin Shannon entropy distinguishing laminar transit from multi-directional panic turbulence.
-  - **Counter-Flow Shear Index**: Antipodal angular momentum overlap detecting colliding crowd streams.
-  - **Spatial Convergence / Compression ($\nabla \cdot \mathbf{v} < 0$)**: Negative flow divergence identifying inward crush into bottlenecks.
-  - **Camera-Shake Filter**: Rejects uniform global frame translation caused by wind/pole vibration.
-- **Polygon Zone Density & Fruin LOS (`src/vision/zone_monitor.py`)**: Footpoint polygon containment (`people/m²`), capacity saturation, per-zone flow sampling, and **Fruin Level-of-Service (LOS A–F)** grading.
-- **Real-Time Gaussian Heatmap & Tactical Overlays (`src/vision/heatmap.py`)**: Temporally smoothed Gaussian kernel splatting (`TURBO`/`INFERNO`/`JET`), color-coded optical flow arrows, zone boundaries, and ByteTrack corner-bracket HUD.
-- **Sliding-Window Predictive Risk Engine (`src/engine/risk_scorer.py`)**:
-  - Weighted physics fusion + high-density turbulence synergy multiplier.
-  - **False-Positive Suppression**: Camera-shake gating, minimum-crowd turbulence gating, hysteresis state bands, and temporal persistence verification (`min_persistence_frames` + `min_persistence_seconds`).
-  - **2–5 Minute Lead Forecasting**: Weighted least-squares escalation slope (`%/min`), projected `+3m` risk, and **Time-to-Critical (TTC)** early warning.
-- **Async Automated Alerting & Forensics (`src/alerts/notifier.py` & `src/database/db.py`)**:
-  - Non-blocking `httpx` dispatch to **Telegram Bot API (`sendPhoto`)** and **Twilio WhatsApp / SMS** with high-res annotated evidence snapshots and per-camera cooldown + severity escalation bypass.
-  - WAL-mode **SQLite** audit trail for incidents, time-series telemetry, and delivery logs.
-- **SOC Dark-Mode Command Dashboard (`frontend/`)**: React + Vite + Tailwind CSS live control room with WebSocket video streaming, interactive layer toggles, scenario simulator, video upload, multi-series SVG telemetry charts, and incident snapshot inspection.
+<div align="center">
+  <video src="docs/demo_walkthrough.mp4" controls width="100%"></video>
+</div>
+
+> Full live showcase of the 4-camera switcher (`cam_01`–`cam_04`), interactive Three.js 3D Spatial Twin, split-screen YOLOv11 + Optical Flow vision HUD, real-time kinetic risk forecasting, Web Audio emergency siren, Telegram alert dispatch, and 1-click PDF audit generation.
 
 ---
 
-## System Architecture
+## 🖥️ 3D Spatial Command Center Showcase
+
+### 1. 3D Digital Twin & Predictive Risk Engine
+
+<p align="center">
+  <img src="docs/hud_3d_twin.png" alt="CrowdShield AI 3D Digital Twin and Predictive Risk Engine" width="100%" />
+</p>
+
+- **3D Digital Twin & Predictive Risk Engine:** Interactive React Three Fiber / Three.js venue stage with holographic polygon zones (`West Entry Corridor`, `Platform Turnstile Bottleneck`, `East Escalator Approach`), live dynamic agent markers, glowing severity transitions, 15s sliding window synergy risk gauge, `2–5 min` projected risk, **Time-to-Crush (TTC)** lead indicator, and the **AI Tactical Action Advisor** banner.
+
+---
+
+### 2. Live Incident Alert Feed, Telegram Dispatch & Fruin LOS Matrix
+
+<p align="center">
+  <img src="docs/hud_alerts_zones.png" alt="Live Incident Alert Feed, Telegram Dispatch and Fruin LOS Matrix" width="100%" />
+</p>
+
+- **Live Incident Alert Feed, Telegram Dispatch & Fruin LOS Matrix:** Picture-in-picture / split **Live AI Vision** feed with toggleable ByteTrack bounding boxes (`Boxes`), temporally smoothed Gaussian heatmaps (`Heat`), optical flow vectors (`Flow`), and polygon zone overlays (`Zones`), counterflow shear readouts, high-res incident snapshots (`telegram:SENT`, `Acknowledge`), medical `PERSON DOWN` escalation, and real-time polygon zone capacity (`LOS-A` through `LOS-F`).
+
+---
+
+### 3. Kinetic Velocity & Entropy Waveforms
+
+<p align="center">
+  <img src="docs/hud_waveforms.png" alt="Kinetic Velocity and Entropy Waveforms" width="100%" />
+</p>
+
+- **Kinetic Velocity & Entropy Waveforms:** Smooth 90-sample rolling SVG telemetry chart tracking **Risk %**, **Flow Velocity (/5 m/s)**, **Angular Entropy %**, **Crowd Density (p/m²)**, and **Radial Compression %** against calibrated `HIGH (70%)` and `CRITICAL (85%)` escalation thresholds.
+
+---
+
+## ⚙️ System Architecture & Predictive Engine
 
 ```mermaid
 flowchart LR
-    CAM["RTSP / MP4 / Webcam / Simulator"] --> SR["StreamReader<br/>(Threaded Drop-Oldest Queue)"]
-    SR --> DET["PersonDetector + ByteTrack<br/>(YOLOv11 ONNX / PyTorch / Fallback)"]
-    SR --> MOT["MotionAnalyzer<br/>(Farneback Flow, Entropy, Divergence)"]
-    DET --> ZM["ZoneMonitor<br/>(Polygon Density & Fruin LOS)"]
-    MOT --> ZM
-    DET --> HM["HeatmapRenderer<br/>(Gaussian Splat + Vector Overlay)"]
-    MOT --> HM
-    ZM --> HM
-    MOT --> RS["RiskScorer<br/>(15s Window, FP Suppression, TTC Forecast)"]
-    ZM --> RS
-    RS -->|Verified HIGH/CRITICAL| AN["AlertNotifier<br/>(Async Telegram & Twilio + Cooldown)"]
-    HM -->|Annotated Snapshot| AN
-    RS --> DB["SQLite WAL Database<br/>(Incidents, Telemetry, Alert Logs)"]
-    AN --> DB
-    HM --> API["FastAPI REST + WebSocket Server"]
-    RS --> API
-    DB --> API
-    API -->|WS /ws/stream & REST| UI["React + Tailwind SOC Dashboard"]
+    INGEST["4-Camera RTSP/Video Ingestion<br/>(cam_01..cam_04 • Active + 0.5Hz Standby)"] --> VISION["YOLOv11n ONNX + Optical Flow<br/>(Shared Session • ByteTrack • Collapse • Entropy)"]
+    VISION --> RISK["5-Factor Synergy Risk Engine<br/>(15s Window • FP Filter • 2-5m TTC + Advisor)"]
+    RISK --> API["FastAPI WebSocket Telemetry<br/>(REST Control • SQLite WAL • fpdf2 Audit)"]
+    API --> HUD["React/Three.js 3D HUD + Telegram/PDF Dispatch<br/>(3D Twin • Waveforms • Siren • Bot Alerts)"]
 ```
+
+### 5-Factor Weighted Risk Synergy Model
+
+| Factor | Weight | Physical Signal & Hazard Semantics |
+| :--- | :---: | :--- |
+| **Crowd Density** | `0.30` | Spatial crowd load across calibrated floor areas ($\text{pax/m}^2$ vs. critical threshold) |
+| **Directional Entropy** | `0.25` | 16-bin Shannon angular entropy ($H \in [0, 1]$) capturing chaotic panic vs. laminar flow |
+| **Velocity Spike** | `0.20` | Sudden crowd surge speed excursions ($\sigma$ deviation above rolling flow baseline) |
+| **Radial Compression** | `0.15` | Negative 2D spatial divergence ($\nabla \cdot \mathbf{v} < 0$) detecting inward mass crush |
+| **Zone Saturation** | `0.10` | Peak bottleneck polygon utilization and Fruin **Level-of-Service (`LOS-A`–`LOS-F`)** pressure |
+
+> **Synergy Multiplier & False-Positive Gating:** When elevated density coincides with turbulent multi-directional shear or compression, a nonlinear density–turbulence synergy term amplifies score escalation, while camera-shake filtering, minimum-crowd gating (`min_people_for_turbulence`), hysteresis bands, and temporal persistence verification prevent transient false alarms.
 
 ---
 
-## Repository Structure
+## 🛠️ Core Capabilities
 
-```text
-crowdshield_ai/
-├── configs/
-│   └── config.yaml              # Camera sources, polygon zones, risk thresholds, alert cooldowns
-├── src/
-│   ├── config.py                # Typed Pydantic YAML & .env configuration loader
-│   ├── ingestion/
-│   │   └── stream_reader.py     # Multi-threaded RTSP / MP4 / webcam / synthetic stream reader
-│   ├── vision/
-│   │   ├── detector.py          # YOLOv11 (ONNX/PyTorch/HOG) + 2-stage Kalman ByteTrack
-│   │   ├── motion_analyzer.py   # Farneback optical flow, velocity spikes, angular entropy, divergence
-│   │   ├── zone_monitor.py      # Polygon zone crowd density (p/m2) & Fruin LOS A-F estimator
-│   │   └── heatmap.py           # Temporal Gaussian density heatmap & flow vector renderer
-│   ├── engine/
-│   │   ├── risk_scorer.py       # Sliding-window Risk Scorer (0-100%), FP filters & TTC forecast
-│   │   └── pipeline.py          # Multi-camera worker orchestration & async alert scheduling
-│   ├── alerts/
-│   │   └── notifier.py          # Async Telegram Bot API + Twilio WhatsApp/SMS dispatcher
-│   ├── database/
-│   │   └── db.py                # SQLite WAL persistence for incidents, telemetry & alert logs
-│   └── api/
-│       └── main.py              # FastAPI REST endpoints & WebSocket live frame/telemetry streams
-├── frontend/                    # React + Tailwind CSS Dark-Mode Security Control Room Dashboard
-├── scripts/
-│   └── export_onnx.py           # YOLOv11 -> ONNX export & ONNX Runtime latency benchmark
-├── sample_data/
-│   ├── generate_sample_video.py # Multi-phase crowd demo MP4 generator
-│   └── README.md                # Webcam, RTSP & public dataset instructions
-├── tests/
-│   └── test_crowdshield.py      # End-to-end unit & FastAPI lifecycle integration tests
-├── Dockerfile
-├── docker-compose.yml
-├── requirements.txt
-└── .env.example
-```
+- **Hardware-Aware CPU Multi-Camera Engine:** Shares a single thread-locked ONNX Runtime session (`imgsz=416`, `frame_skip=2`, `ORT_SEQUENTIAL`) across 4 camera feeds, running full inference on the active camera while throttling standby cameras to `0.5 Hz`.
+- **Fallen Person / Medical Emergency (`PERSON DOWN`):** Zero-extra-RAM posture transition detector flags stationary vertical-to-horizontal collapses (`width >= 1.35 * height` for `>= 3.0s`), renders pulsing 3D medical beacons, triggers the Web Audio alarm siren, and logs dedicated medical alerts.
+- **Zero-Latency AI Tactical Advisor + 1-Click PDF Shift Audit:** Produces immediate crowd-diversion guidance on `ELEVATED`–`CRITICAL` events (with optional `GROQ_API_KEY` / `OPENAI_API_KEY` enrichment) and exports executive incident & zone audit PDFs (`GET /api/reports/export-pdf`).
+- **In-App Guard Alert Configuration:** Configure Telegram Bot credentials, Twilio WhatsApp/SMS numbers, cooldowns, and critical risk thresholds live via the **Guard Alert Setup** modal (`/api/settings/alerts`).
 
 ---
 
-## Quickstart (Local Development)
+## 🚀 Quickstart
 
-### 1. Python Backend Setup
+### Option A: Docker Compose (`Port 7860`)
+
+```bash
+cp .env.example .env
+docker-compose up --build
+```
+
+Open **http://localhost:7860** to access the single-container 3D Tactical HUD, REST API, and WebSockets.
+
+### Option B: Local Python Backend + React Vite Dashboard
+
+**1. Start FastAPI Backend (`port 8000`):**
 
 ```bash
 python -m venv .venv
@@ -125,134 +127,85 @@ python -m venv .venv
 
 pip install -r requirements.txt
 cp .env.example .env
-```
-
-Generate the multi-phase demo crowd video (optional — the system also supports real-time synthetic fallback if the MP4 is absent):
-
-```bash
-python sample_data/generate_sample_video.py
-```
-
-Start the FastAPI backend:
-
-```bash
-uvicorn src.api.main:app --host 0.0.0.0 --port 8000 --reload
-```
-
-### 2. React Control Room Dashboard Setup
-
-In a second terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open **http://localhost:5173** in your browser. Vite automatically proxies `/api` and `/ws` calls to FastAPI on port `8000`.
-
-For single-port production serving (FastAPI serves `frontend/dist` directly):
-
-```bash
-cd frontend && npm run build && cd ..
+python scripts/export_onnx.py --weights models/yolo11n.pt --output models/yolo11n.onnx --imgsz 416 --dynamic
 uvicorn src.api.main:app --host 0.0.0.0 --port 8000
 ```
 
----
-
-## Exporting YOLOv11 to ONNX for High-FPS Inference
-
-Export `yolo11n.pt` (auto-downloaded by Ultralytics or local weights) to static `640x640` ONNX and benchmark latency:
+**2. Start React + Three.js Vite Frontend (`port 5173`):**
 
 ```bash
-python scripts/export_onnx.py --weights models/yolo11n.pt --output models/yolo11n.onnx --imgsz 640
+npm --prefix frontend install
+npm --prefix frontend run dev
 ```
 
-Once `models/yolo11n.onnx` exists, `PersonDetector` (`backend: "auto"`) automatically switches to **ONNX Runtime** (`CUDAExecutionProvider` if available, else `CPUExecutionProvider`).
+Visit **http://localhost:5173** for local development with live HMR, or run `python app.py` to launch the production single-port server (`http://localhost:7860/` + Gradio console at `http://localhost:7860/gradio`).
 
 ---
 
-## Automated Alerting Setup (Telegram & Twilio)
+## 📂 Project Structure
 
-Configure credentials in `.env`:
-
-1. **Telegram Bot API**:
-   - Create a bot via `@BotFather` to obtain `TELEGRAM_BOT_TOKEN`.
-   - Set `TELEGRAM_CHAT_ID` to your security operations group/channel ID.
-   - Alerts attach the annotated JPEG incident snapshot via `sendPhoto`.
-2. **Twilio WhatsApp / SMS**:
-   - Set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM_NUMBER`, and comma-separated `TWILIO_TO_NUMBERS`.
-   - Set `alerts.twilio.channel` in `configs/config.yaml` to `"whatsapp"` or `"sms"`.
-   - Optionally set `PUBLIC_MEDIA_BASE_URL` if your server is externally reachable to attach `MediaUrl` snapshots.
-
-If credentials are unset, alerts operate in safe **`DRY_RUN`** mode — saving annotated JPEG snapshots under `data/snapshots/` and recording audit entries in SQLite without failing.
-
----
-
-## Docker Deployment
-
-```bash
-cp .env.example .env
-docker compose up --build -d
+```text
+crowdshield_ai/
+├── app.py                              # Unified Hugging Face Spaces / Gradio + FastAPI entry point (port 7860)
+├── configs/
+│   └── config.yaml                     # 4-camera config, polygon zones, risk weights & alert thresholds
+├── docs/                               # Showcase walkthrough video & 3D HUD screenshots
+│   ├── demo_walkthrough.mp4
+│   ├── hud_3d_twin.png
+│   ├── hud_alerts_zones.png
+│   └── hud_waveforms.png
+├── frontend/
+│   ├── dist/                           # Pre-built production React 3D HUD bundle served by FastAPI
+│   └── src/
+│       ├── App.jsx                     # 4-camera command center, WebSockets, PDF export & alarm state
+│       ├── config/api.js               # Dynamic origin / WS URL resolver (prod & Vite dev)
+│       ├── hooks/useAlertSiren.js      # Web Audio two-tone emergency siren synth
+│       └── components/
+│           ├── SpatialCrowdTwin.jsx    # Three.js / R3F 3D Digital Twin stage & medical beacons
+│           ├── RiskGauge.jsx           # Kinetic radial risk meter, TTC forecast & AI Tactical Advisor
+│           ├── TelemetryCharts.jsx     # 90-sample kinetic velocity, entropy & density SVG waveforms
+│           ├── ZoneMatrix.jsx          # Polygon zone capacity saturation & Fruin LOS matrix
+│           ├── IncidentPanel.jsx       # Live incident alert feed, Telegram status & snapshot modal
+│           ├── GuardSettingsModal.jsx  # In-app Telegram / Twilio guard credential configuration
+│           ├── SourceModal.jsx         # Multi-video upload library, RTSP/webcam & scenario switcher
+│           ├── HudPrimitives.jsx       # Tactical corner brackets & frosted-glass HUD containers
+│           └── ErrorBoundary.jsx       # Defensive render recovery boundary
+├── models/
+│   └── yolo11n.onnx                    # CPU-optimized 416x416 dynamic YOLOv11n ONNX weights
+├── sample_data/
+│   ├── generate_sample_video.py        # Multi-phase crowd demo generator
+│   └── README.md
+├── scripts/
+│   └── export_onnx.py                  # YOLOv11 -> ONNX exporter & CPU/CUDA latency benchmark
+├── src/
+│   ├── config.py                       # Pydantic YAML & .env configuration models
+│   ├── ingestion/stream_reader.py      # Threaded RTSP/MP4/webcam/synthetic reader + 0.5Hz standby throttle
+│   ├── vision/
+│   │   ├── detector.py                 # Shared-session ONNX/YOLO/HOG + ByteTrack + fallen-person detector
+│   │   ├── motion_analyzer.py          # Farneback optical flow, angular entropy, counterflow & divergence
+│   │   ├── zone_monitor.py             # Polygon density (p/m²) & Fruin LOS A–F classifier
+│   │   └── heatmap.py                  # Gaussian splat heatmap, flow vectors & PERSON DOWN overlays
+│   ├── engine/
+│   │   ├── risk_scorer.py              # 5-factor synergy risk scorer, FP filters & 2–5m TTC forecast
+│   │   ├── tactical_advisor.py         # Hybrid offline rule + optional LLM tactical action engine
+│   │   ├── pdf_report.py               # fpdf2 executive shift audit PDF report generator
+│   │   └── pipeline.py                 # 4-camera active/standby orchestration & async alerting
+│   ├── alerts/notifier.py              # Non-blocking Telegram sendPhoto & Twilio WhatsApp/SMS dispatcher
+│   ├── database/db.py                  # SQLite WAL persistence for telemetry, incidents & dispatch logs
+│   └── api/main.py                     # FastAPI REST endpoints, WebSocket streams & static SPA serving
+├── tests/
+│   └── test_crowdshield.py             # Unit & end-to-end API/WebSocket/PDF/Gradio test suite
+├── Dockerfile                          # Production Python 3.11 + Node 20 single-container build (port 7860)
+├── docker-compose.yml                  # One-command container orchestration
+└── requirements.txt                    # Python backend dependencies
 ```
 
-Then visit **http://localhost:8000**.
-
 ---
 
-## Key API & WebSocket Endpoints
+<div align="center">
 
-| Endpoint | Method | Purpose |
-| :--- | :--- | :--- |
-| `/api/health` | `GET` | Service status, active cameras, FPS & detector backend |
-| `/api/telemetry/latest` | `GET` | Live crowd metrics across all active cameras |
-| `/api/telemetry/history` | `GET` | Historical SQLite time-series telemetry |
-| `/api/incidents` | `GET` | Paginated incident audit log with snapshot filenames |
-| `/api/incidents/{id}/acknowledge` | `POST` | Acknowledge an incident as SOC operator |
-| `/api/alerts/test` | `POST` | Trigger diagnostic alert & annotated snapshot |
-| `/api/simulation/scenario` | `POST` | Switch scenario (`auto_cycle`, `normal`, `surge`, `counterflow`, `crush`) |
-| `/api/videos/upload` | `POST` | Upload `.mp4`/`.avi` video to stream live into pipeline |
-| `/api/cameras/{id}/zones` | `PUT` | Update polygon zones dynamically |
-| `/ws/stream/{camera_id}` | `WS` | Live base64 JPEG frames + telemetry + overlay toggles |
-| `/ws/telemetry` | `WS` | Multi-camera lightweight JSON telemetry stream |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:0891b2,100:050811&height=130&section=footer&text=Built%20by%20Anant%20Raj%20Malik&fontSize=24&fontColor=f8fafc&fontAlignY=68&desc=github.com%2Fanantmalik1%20%E2%80%A2%20CrowdShield%20AI&descAlignY=86&descSize=14" width="100%" alt="Built by Anant Raj Malik" />
 
----
+**Crafted by [Anant Raj Malik](https://github.com/anantmalik1)**
 
-## Mathematical Risk Formulation
-
-CrowdShield AI combines spatial crowding and fluid-like crowd turbulence indicators:
-
-1. **Directional Angular Entropy ($H$)**: Active Farneback optical flow angles $\theta \in [0, 2\pi)$ are binned ($N = 16$) weighted by speed magnitude:
-   $$H = -\frac{1}{\ln N} \sum_{k=1}^{N} p_k \ln p_k \in [0, 1]$$
-2. **Counter-Flow Index ($C_{\text{opp}}$)**: Measures colliding pedestrian streams via antipodal bin overlap:
-   $$C_{\text{opp}} = 200 \sum_{k=1}^{N/2} \sqrt{p_k \, p_{k + N/2}}$$
-3. **Bottleneck Compression ($\nabla \cdot \mathbf{v} < 0$)**: Negative 2D spatial divergence captures inward radial mass compression toward choke points.
-4. **Composite Score & Predictive Lead**:
-   $$R_{\text{raw}} = \sum_i w_i S_i + 0.24 \left(\frac{S_{\text{density}}}{100}\right) S_{\text{turbulence}}$$
-   Smoothed over a 15s sliding window with EMA + median filtering, gated by minimum crowd count, camera-shake detection, hysteresis bands, and temporal persistence (`min_persistence_seconds`), while weighted linear regression estimates **Time-to-Critical (TTC)** 2–5 minutes ahead.
-
----
-
-## Measured Pipeline Benchmark Metrics
-
-Measured locally across 115 frames of `sample_data/demo_crowd.mp4` (`960×540` BGR, `flow_scale: 0.35`, CPU execution):
-
-| Pipeline Stage | Mean Latency (ms) | Notes |
-| :--- | :---: | :--- |
-| **Person Detection + ByteTrack** (`mog2-crowd-fallback`) | 21.87 ms | 2-stage Kalman + Hungarian association |
-| **Farneback Optical Flow + Crowd Physics** | 38.74 ms | Velocity spikes, 16-bin angular entropy, divergence |
-| **Polygon Zone Monitor & Fruin LOS** | 3.48 ms | 3 calibrated polygon zones + per-zone flow |
-| **Sliding-Window Risk Scorer & TTC Forecast** | 0.40 ms | 15s window, EMA, hysteresis, FP suppression |
-| **Gaussian Heatmap & Overlay Renderer** | 21.03 ms | Quarter-res Gaussian splat, flow arrows, HUD |
-| **JPEG Stream Encoding** (`quality=82`) | 2.97 ms | Ready for WebSocket broadcast |
-| **Total End-to-End Frame Pipeline** | **88.49 ms (11.3 FPS)** | **P95: 110.02 ms** on CPU (no GPU required) |
-
-> **ONNX / GPU Acceleration**: Exporting YOLOv11 via `scripts/export_onnx.py` enables `CUDAExecutionProvider` (or optimized CPU `ONNXRuntime`) automatically when `models/yolo11n.onnx` is present.
-
----
-
-## Running Tests
-
-```bash
-pytest -v
-```
+</div>
