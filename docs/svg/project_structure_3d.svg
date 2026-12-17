@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%" role="img" aria-label="CrowdShield AI 3D Holographic Repository Blueprint">
+  <defs>
+    <linearGradient id="bpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070f" />
+      <stop offset="100%" stop-color="#070d1c" />
+    </linearGradient>
+    <linearGradient id="bpCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c1528" stop-opacity="0.94" />
+      <stop offset="100%" stop-color="#050914" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0" />
+      <stop offset="75%" stop-color="#06b6d4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.80" />
+    </linearGradient>
+    <pattern id="bpGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#06b6d4" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+    <clipPath id="bpClip">
+      <rect x="6" y="6" width="1188" height="428" rx="14" />
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="440" rx="16" fill="url(#bpBg)" />
+  <g clip-path="url(#bpClip)">
+    <rect x="0" y="0" width="1200" height="440" fill="url(#bpGrid)" />
+
+    <!-- Header -->
+    <text x="34" y="34" fill="#22d3ee" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1.6">3D HOLOGRAPHIC REPOSITORY BLUEPRINT // CROWDSHIELD_AI/</text>
+    <text x="1166" y="34" text-anchor="end" fill="#10b981" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">MODULAR FULL-STACK ARCHITECTURE</text>
+
+    <!-- COLUMN 1: ENTRY, CONFIG & CONTAINERS -->
+    <g transform="translate(32, 62)">
+      <polygon points="0,0 12,-10 354,-10 342,0" fill="#06b6d4" fill-opacity="0.26" stroke="#22d3ee" stroke-width="1" />
+      <polygon points="342,0 354,-10 354,344 342,354" fill="#0891b2" fill-opacity="0.18" stroke="#06b6d4" stroke-width="1" />
+      <rect x="0" y="0" width="342" height="354" rx="10" fill="url(#bpCard)" stroke="#06b6d4" stroke-opacity="0.5" stroke-width="1.4" />
+      <text x="18" y="28" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">01 // ENTRY, CONFIG &amp; DOCKER</text>
+      <line x1="18" y1="40" x2="324" y2="40" stroke="#1e293b" />
+
+      <g font-family="'JetBrains Mono', monospace" font-size="11.5">
+        <circle cx="24" cy="70" r="4" fill="#10b981"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite" /></circle>
+        <text x="38" y="74" fill="#f8fafc" font-weight="800">app.py</text>
+        <text x="38" y="92" fill="#94a3b8" font-size="10">HF Gradio + FastAPI mount (:7860)</text>
+
+        <circle cx="24" cy="130" r="4" fill="#06b6d4"><animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite" /></circle>
+        <text x="38" y="134" fill="#f8fafc" font-weight="800">configs/</text>
+        <text x="38" y="152" fill="#94a3b8" font-size="10">config.yaml • 4-cam polygon ROI</text>
+
+        <circle cx="24" cy="190" r="4" fill="#f59e0b"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite" /></circle>
+        <text x="38" y="194" fill="#f8fafc" font-weight="800">Dockerfile</text>
+        <text x="38" y="212" fill="#94a3b8" font-size="10">Python 3.11 + Node 20 + ONNX</text>
+
+        <circle cx="24" cy="250" r="4" fill="#06b6d4"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" /></circle>
+        <text x="38" y="254" fill="#f8fafc" font-weight="800">docker-compose.yml</text>
+        <text x="38" y="272" fill="#94a3b8" font-size="10">Single-container orchestration</text>
+
+        <circle cx="24" cy="308" r="4" fill="#10b981"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.0s" repeatCount="indefinite" /></circle>
+        <text x="38" y="312" fill="#f8fafc" font-weight="800">models/ &amp; scripts/</text>
+        <text x="38" y="330" fill="#94a3b8" font-size="10">yolo11n.onnx + export_onnx.py</text>
+      </g>
+    </g>
+
+    <!-- COLUMN 2: CORE PYTHON AI & API ENGINE -->
+    <g transform="translate(402, 62)">
+      <polygon points="0,0 12,-10 404,-10 392,0" fill="#10b981" fill-opacity="0.26" stroke="#34d399" stroke-width="1" />
+      <polygon points="392,0 404,-10 404,344 392,354" fill="#059669" fill-opacity="0.18" stroke="#10b981" stroke-width="1" />
+      <rect x="0" y="0" width="392" height="354" rx="10" fill="url(#bpCard)" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.4" />
+      <text x="18" y="28" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">02 // AI VISION, ENGINE &amp; API BACKEND</text>
+      <line x1="18" y1="40" x2="374" y2="40" stroke="#1e293b" />
+
+      <g font-family="'JetBrains Mono', monospace" font-size="11.5">
+        <circle cx="24" cy="68" r="4" fill="#22d3ee"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite" /></circle>
+        <text x="38" y="72" fill="#f8fafc" font-weight="800">src/api/</text>
+        <text x="38" y="88" fill="#94a3b8" font-size="10">main.py • REST, WebSockets &amp; SPA host</text>
+
+        <circle cx="24" cy="118" r="4" fill="#10b981"><animate attributeName="opacity" values="1;0.35;1" dur="1.9s" repeatCount="indefinite" /></circle>
+        <text x="38" y="122" fill="#f8fafc" font-weight="800">src/vision/</text>
+        <text x="38" y="138" fill="#94a3b8" font-size="10">detector, motion_analyzer, zone_monitor, heatmap</text>
+
+        <circle cx="24" cy="168" r="4" fill="#f59e0b"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.4s" repeatCount="indefinite" /></circle>
+        <text x="38" y="172" fill="#f8fafc" font-weight="800">src/engine/</text>
+        <text x="38" y="188" fill="#94a3b8" font-size="10">risk_scorer, pipeline, tactical_advisor, pdf_report</text>
+
+        <circle cx="24" cy="218" r="4" fill="#06b6d4"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" /></circle>
+        <text x="38" y="222" fill="#f8fafc" font-weight="800">src/ingestion/</text>
+        <text x="38" y="238" fill="#94a3b8" font-size="10">stream_reader.py • Active + 0.5Hz standby threads</text>
+
+        <circle cx="24" cy="268" r="4" fill="#ef4444"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.3s" repeatCount="indefinite" /></circle>
+        <text x="38" y="272" fill="#f8fafc" font-weight="800">src/alerts/</text>
+        <text x="38" y="288" fill="#94a3b8" font-size="10">notifier.py • Async Telegram &amp; Twilio dispatch</text>
+
+        <circle cx="24" cy="318" r="4" fill="#f59e0b"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite" /></circle>
+        <text x="38" y="322" fill="#f8fafc" font-weight="800">src/database/</text>
+        <text x="38" y="338" fill="#94a3b8" font-size="10">db.py • SQLite WAL incidents &amp; telemetry logs</text>
+      </g>
+    </g>
+
+    <!-- COLUMN 3: 3D SPATIAL COMMAND FRONTEND -->
+    <g transform="translate(822, 62)">
+      <polygon points="0,0 12,-10 354,-10 342,0" fill="#f59e0b" fill-opacity="0.26" stroke="#fbbf24" stroke-width="1" />
+      <polygon points="342,0 354,-10 354,344 342,354" fill="#d97706" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1" />
+      <rect x="0" y="0" width="342" height="354" rx="10" fill="url(#bpCard)" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1.4" />
+      <text x="18" y="28" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">03 // 3D TACTICAL HUD FRONTEND</text>
+      <line x1="18" y1="40" x2="324" y2="40" stroke="#1e293b" />
+
+      <g font-family="'JetBrains Mono', monospace" font-size="11">
+        <circle cx="24" cy="68" r="4" fill="#22d3ee"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.7s" repeatCount="indefinite" /></circle>
+        <text x="38" y="72" fill="#f8fafc" font-weight="800">frontend/src/components/</text>
+
+        <text x="38" y="96" fill="#67e8f9">├─ SpatialCrowdTwin.jsx</text>
+        <text x="38" y="116" fill="#6ee7b7">├─ RiskGauge.jsx</text>
+        <text x="38" y="136" fill="#fde68a">├─ TelemetryCharts.jsx</text>
+        <text x="38" y="156" fill="#cbd5e1">├─ ZoneMatrix.jsx</text>
+        <text x="38" y="176" fill="#fca5a5">├─ IncidentPanel.jsx</text>
+        <text x="38" y="196" fill="#cbd5e1">├─ GuardSettingsModal.jsx</text>
+        <text x="38" y="216" fill="#cbd5e1">└─ SourceModal.jsx</text>
+
+        <!-- Isometric Mini Layer Stack Graphic -->
+        <g transform="translate(170, 290)">
+          <polygon points="0,-36 74,-16 0,4 -74,-16" fill="#06b6d4" fill-opacity="0.22" stroke="#22d3ee" stroke-width="1.2">
+            <animateTransform attributeName="transform" type="translate" values="0,-2;0,2;0,-2" dur="3.8s" repeatCount="indefinite" />
+          </polygon>
+          <polygon points="0,-16 74,4 0,24 -74,4" fill="#10b981" fill-opacity="0.20" stroke="#34d399" stroke-width="1.2" />
+          <polygon points="0,4 74,24 0,44 -74,24" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-width="1.2">
+            <animateTransform attributeName="transform" type="translate" values="0,2;0,-2;0,2" dur="3.8s" repeatCount="indefinite" />
+          </polygon>
+          <text x="0" y="58" text-anchor="middle" fill="#64748b" font-size="9.5" font-weight="700">HUD ↔ WEBSOCKET ↔ ONNX</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Full-Blueprint Sweeping Vertical Laser Scanline -->
+    <rect x="0" y="-40" width="1200" height="40" fill="url(#laserBeam)">
+      <animateTransform attributeName="transform" type="translate" values="0,30;0,460" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <rect x="4" y="4" width="1192" height="432" rx="15" fill="none" stroke="#06b6d4" stroke-opacity="0.35" stroke-width="1.5" />
+</svg>

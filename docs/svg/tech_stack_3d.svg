@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%" role="img" aria-label="CrowdShield AI 3D Holographic Tech Stack">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070f" />
+      <stop offset="100%" stop-color="#070d1d" />
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#050914" stop-opacity="0.96" />
+    </linearGradient>
+    <filter id="hexGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#stackBg)" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.5" />
+
+  <!-- Subtle Background Holographic Hex Grid Mesh -->
+  <g stroke="#06b6d4" stroke-opacity="0.12" stroke-width="1">
+    <line x1="160" y1="100" x2="1040" y2="100" />
+    <line x1="180" y1="194" x2="1060" y2="194" />
+    <line x1="160" y1="288" x2="1040" y2="288" />
+    <line x1="280" y1="64" x2="320" y2="326" />
+    <line x1="590" y1="64" x2="620" y2="326" />
+    <line x1="900" y1="64" x2="930" y2="326" />
+  </g>
+
+  <text x="34" y="34" fill="#22d3ee" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1.6">3D HOLOGRAPHIC TECH STACK // FULL-STACK SYSTEM MATRIX</text>
+  <text x="1166" y="34" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">12 CORE MODULES ACTIVE</text>
+
+  <!-- ROW 1 (y=60): Python 3.11 | FastAPI | YOLOv11 ONNX | OpenCV -->
+  <g>
+    <g transform="translate(36, 62)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#06b6d4" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#0891b2" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#06b6d4" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#06b6d4" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">PY</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Python 3.11</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Async Worker Orchestration</text>
+      <animateTransform attributeName="transform" type="translate" values="36,62;36,57;36,62" dur="4.2s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(320, 62)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#10b981" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#059669" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#10b981" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">API</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">FastAPI</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">REST + SPA Lifespan Server</text>
+      <animateTransform attributeName="transform" type="translate" values="320,62;320,67;320,62" dur="4.6s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(604, 62)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#06b6d4" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#0891b2" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#06b6d4" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#06b6d4" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800">ORT</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">YOLOv11 ONNX</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">416px Shared CPU Session</text>
+      <animateTransform attributeName="transform" type="translate" values="604,62;604,57;604,62" dur="4.0s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(888, 62)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#f59e0b" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#d97706" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#f59e0b" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">CV2</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">OpenCV</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Farneback Flow &amp; Heatmaps</text>
+      <animateTransform attributeName="transform" type="translate" values="888,62;888,67;888,62" dur="4.8s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- ROW 2 (staggered +20px X for isometric honeycomb look): React 18 | Three.js / Vite | Tailwind CSS | WebSockets -->
+  <g>
+    <g transform="translate(56, 156)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#06b6d4" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#0891b2" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#22d3ee" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#06b6d4" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">JSX</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">React 18</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Concurrent SOC HUD State</text>
+      <animateTransform attributeName="transform" type="translate" values="56,156;56,161;56,156" dur="4.5s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(340, 156)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#10b981" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#059669" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#10b981" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">3D</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Three.js / Vite</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">R3F Instanced Spatial Twin</text>
+      <animateTransform attributeName="transform" type="translate" values="340,156;340,151;340,156" dur="4.1s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(624, 156)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#06b6d4" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#0891b2" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#06b6d4" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#06b6d4" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">CSS</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Tailwind CSS</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Glassmorphic Tactical UI</text>
+      <animateTransform attributeName="transform" type="translate" values="624,156;624,161;624,156" dur="4.7s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(908, 156)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#10b981" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#059669" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#10b981" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">WSS</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">WebSockets</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Full-Duplex Telemetry Push</text>
+      <animateTransform attributeName="transform" type="translate" values="908,156;908,151;908,156" dur="4.3s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- ROW 3: SQLite | Docker | Telegram Bot API | Gradio -->
+  <g>
+    <g transform="translate(36, 250)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#f59e0b" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#d97706" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#f59e0b" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">SQL</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">SQLite</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">WAL Incident &amp; Trend Audit</text>
+      <animateTransform attributeName="transform" type="translate" values="36,250;36,245;36,250" dur="4.4s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(320, 250)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#06b6d4" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#0891b2" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#06b6d4" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#06b6d4" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">DCK</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Docker</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">Single-Container Port 7860</text>
+      <animateTransform attributeName="transform" type="translate" values="320,250;320,255;320,250" dur="4.8s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(604, 250)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#ef4444" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#b91c1c" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#ef4444" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#ef4444" fill-opacity="0.18" stroke="#f87171" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#fca5a5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">BOT</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Telegram Bot API</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">sendPhoto + fpdf2 Reports</text>
+      <animateTransform attributeName="transform" type="translate" values="604,250;604,245;604,250" dur="4.2s" repeatCount="indefinite" />
+    </g>
+
+    <g transform="translate(888, 250)">
+      <polygon points="0,0 8,-7 262,-7 254,0" fill="#f59e0b" fill-opacity="0.28" />
+      <polygon points="254,0 262,-7 262,67 254,74" fill="#d97706" fill-opacity="0.22" />
+      <rect x="0" y="0" width="254" height="74" rx="9" fill="url(#tileBg)" stroke="#f59e0b" stroke-width="1.4" />
+      <polygon points="34,16 51,26 51,48 34,58 17,48 17,26" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-width="1.4" filter="url(#hexGlow)" />
+      <text x="34" y="42" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">GRD</text>
+      <text x="66" y="34" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Gradio</text>
+      <text x="66" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10.5">HF Spaces Mount at /gradio</text>
+      <animateTransform attributeName="transform" type="translate" values="888,250;888,255;888,250" dur="4.5s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>

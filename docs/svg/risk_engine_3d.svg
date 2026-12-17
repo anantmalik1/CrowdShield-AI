@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="100%" role="img" aria-label="CrowdShield AI 5-Factor Predictive Risk Synergy Model">
+  <defs>
+    <linearGradient id="riskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070f" />
+      <stop offset="100%" stop-color="#070d1d" />
+    </linearGradient>
+    <linearGradient id="panelSurf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#060b18" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="barCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#f87171" />
+    </linearGradient>
+    <linearGradient id="gaugeArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+    <filter id="barGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="260" rx="16" fill="url(#riskBg)" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.5" />
+
+  <text x="34" y="34" fill="#22d3ee" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1.6">5-FACTOR PREDICTIVE RISK SYNERGY ENGINE // LIVE PHYSICS TELEMETRY</text>
+  <text x="1166" y="34" text-anchor="end" fill="#f59e0b" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">15s SLIDING WINDOW + HYSTERESIS GATE</text>
+
+  <!-- Left 3D Panel: 5 Animated Telemetry Factor Bars -->
+  <polygon points="32,52 44,44 792,44 780,52" fill="#06b6d4" fill-opacity="0.22" />
+  <rect x="32" y="52" width="748" height="190" rx="10" fill="url(#panelSurf)" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1.3" />
+
+  <!-- Factor 1: Crowd Density (w = 0.30) -->
+  <g transform="translate(52, 70)">
+    <text x="0" y="13" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Crowd Density</text>
+    <rect x="150" y="0" width="68" height="18" rx="4" fill="#06b6d4" fill-opacity="0.16" stroke="#06b6d4" stroke-opacity="0.4" />
+    <text x="184" y="13" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">w = 0.30</text>
+    <rect x="234" y="2" width="414" height="14" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+    <rect x="236" y="4" width="335" height="10" rx="3" fill="url(#barCyan)" filter="url(#barGlow)">
+      <animate attributeName="width" values="295;368;320;295" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="706" y="13" text-anchor="end" fill="#22d3ee" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">84%</text>
+  </g>
+
+  <!-- Factor 2: Directional Entropy (w = 0.25) -->
+  <g transform="translate(52, 105)">
+    <text x="0" y="13" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Directional Entropy</text>
+    <rect x="150" y="0" width="68" height="18" rx="4" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-opacity="0.4" />
+    <text x="184" y="13" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">w = 0.25</text>
+    <rect x="234" y="2" width="414" height="14" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+    <rect x="236" y="4" width="310" height="10" rx="3" fill="url(#barAmber)" filter="url(#barGlow)">
+      <animate attributeName="width" values="265;348;290;265" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <text x="706" y="13" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">79%</text>
+  </g>
+
+  <!-- Factor 3: Velocity Spike (w = 0.20) -->
+  <g transform="translate(52, 140)">
+    <text x="0" y="13" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Velocity Spike</text>
+    <rect x="150" y="0" width="68" height="18" rx="4" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="184" y="13" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">w = 0.20</text>
+    <rect x="234" y="2" width="414" height="14" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+    <rect x="236" y="4" width="248" height="10" rx="3" fill="url(#barEmerald)" filter="url(#barGlow)">
+      <animate attributeName="width" values="195;295;230;195" dur="3.1s" repeatCount="indefinite" />
+    </rect>
+    <text x="706" y="13" text-anchor="end" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">64%</text>
+  </g>
+
+  <!-- Factor 4: Radial Compression (w = 0.15) -->
+  <g transform="translate(52, 175)">
+    <text x="0" y="13" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Radial Compression</text>
+    <rect x="150" y="0" width="68" height="18" rx="4" fill="#ef4444" fill-opacity="0.16" stroke="#ef4444" stroke-opacity="0.4" />
+    <text x="184" y="13" text-anchor="middle" fill="#fca5a5" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">w = 0.15</text>
+    <rect x="234" y="2" width="414" height="14" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+    <rect x="236" y="4" width="352" height="10" rx="3" fill="url(#barCrimson)" filter="url(#barGlow)">
+      <animate attributeName="width" values="305;386;335;305" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+    <text x="706" y="13" text-anchor="end" fill="#f87171" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">88%</text>
+  </g>
+
+  <!-- Factor 5: Zone Saturation (w = 0.10) -->
+  <g transform="translate(52, 210)">
+    <text x="0" y="13" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Zone Saturation</text>
+    <rect x="150" y="0" width="68" height="18" rx="4" fill="#06b6d4" fill-opacity="0.16" stroke="#06b6d4" stroke-opacity="0.4" />
+    <text x="184" y="13" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">w = 0.10</text>
+    <rect x="234" y="2" width="414" height="14" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+    <rect x="236" y="4" width="320" height="10" rx="3" fill="url(#barCyan)" filter="url(#barGlow)">
+      <animate attributeName="width" values="285;342;305;285" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="706" y="13" text-anchor="end" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">76%</text>
+  </g>
+
+  <!-- Right 3D Kinetic Radial Gauge Card -->
+  <polygon points="802,52 814,44 1178,44 1166,52" fill="#ef4444" fill-opacity="0.22" />
+  <rect x="802" y="52" width="364" height="190" rx="10" fill="url(#panelSurf)" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.3" />
+
+  <g transform="translate(904, 152)">
+    <!-- Rotating Dashed Outer HUD Ring -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <!-- Static Base Track Arc -->
+    <path d="M -52,32 A 60,60 0 1,1 52,32" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round" />
+    <!-- Animated Gradient Risk Arc -->
+    <path d="M -52,32 A 60,60 0 1,1 52,32" fill="none" stroke="url(#gaugeArc)" stroke-width="10" stroke-linecap="round" stroke-dasharray="262" stroke-dashoffset="42" filter="url(#barGlow)">
+      <animate attributeName="stroke-dashoffset" values="62;26;48;62" dur="3.8s" repeatCount="indefinite" />
+    </path>
+    <text x="0" y="-4" text-anchor="middle" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="23" font-weight="900">86.4%</text>
+    <text x="0" y="15" text-anchor="middle" fill="#f87171" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">CRITICAL SYNERGY</text>
+    <text x="0" y="48" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="9">FRUIN LOS-E / F</text>
+  </g>
+
+  <!-- Right Card Telemetry Pills -->
+  <g transform="translate(1002, 74)" font-family="'JetBrains Mono', monospace">
+    <rect x="0" y="0" width="144" height="44" rx="7" fill="#060b18" stroke="#f59e0b" stroke-opacity="0.45" />
+    <text x="12" y="16" fill="#94a3b8" font-size="9.5" font-weight="700">EST. TIME-TO-CRUSH</text>
+    <text x="12" y="34" fill="#fbbf24" font-size="15" font-weight="800">TTC: 1.4 MIN</text>
+
+    <rect x="0" y="54" width="144" height="44" rx="7" fill="#060b18" stroke="#ef4444" stroke-opacity="0.45" />
+    <text x="12" y="70" fill="#94a3b8" font-size="9.5" font-weight="700">SYNERGY MULTIPLIER</text>
+    <text x="12" y="88" fill="#f87171" font-size="14" font-weight="800">+0.24x BOOST</text>
+
+    <rect x="0" y="108" width="144" height="42" rx="7" fill="#060b18" stroke="#10b981" stroke-opacity="0.45" />
+    <text x="12" y="125" fill="#94a3b8" font-size="9.5" font-weight="700">FALSE-POSITIVE GATE</text>
+    <text x="12" y="141" fill="#34d399" font-size="11.5" font-weight="800">SHAKE + 2s PERSIST</text>
+  </g>
+</svg>

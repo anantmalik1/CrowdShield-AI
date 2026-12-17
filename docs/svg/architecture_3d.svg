@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" role="img" aria-label="CrowdShield AI 3D Isometric System Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070f" />
+      <stop offset="100%" stop-color="#070c1b" />
+    </linearGradient>
+
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#060b18" stop-opacity="0.96" />
+    </linearGradient>
+
+    <filter id="glowBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="400" rx="16" fill="url(#archBg)" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.5" />
+
+  <!-- Subtle Isometric Stage Floor -->
+  <g stroke="#06b6d4" stroke-opacity="0.16" stroke-width="1">
+    <polygon points="80,295 1120,295 1175,375 25,375" fill="#06b6d4" fill-opacity="0.03" />
+    <line x1="60" y1="315" x2="1140" y2="315" />
+    <line x1="40" y1="342" x2="1160" y2="342" />
+    <line x1="250" y1="295" x2="210" y2="375" />
+    <line x1="485" y1="295" x2="465" y2="375" />
+    <line x1="715" y1="295" x2="735" y2="375" />
+    <line x1="950" y1="295" x2="990" y2="375" />
+  </g>
+
+  <!-- Header -->
+  <text x="34" y="34" fill="#22d3ee" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1.6">3D ISOMETRIC TELEMETRY ARCHITECTURE // END-TO-END PIPELINE</text>
+  <text x="1166" y="34" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">LOW-LATENCY CPU + WEBSOCKET STREAMING</text>
+
+  <!-- Animated Bezier Data Pipes Between 5 Floating 3D Blocks -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path d="M 224,186 C 246,186 246,156 270,156" stroke="#06b6d4" stroke-opacity="0.35" stroke-dasharray="5 5" />
+    <path d="M 454,156 C 476,156 476,192 500,192" stroke="#10b981" stroke-opacity="0.35" stroke-dasharray="5 5" />
+    <path d="M 684,192 C 706,192 706,152 730,152" stroke="#f59e0b" stroke-opacity="0.35" stroke-dasharray="5 5" />
+    <path d="M 914,152 C 936,152 936,184 960,184" stroke="#ef4444" stroke-opacity="0.35" stroke-dasharray="5 5" />
+  </g>
+
+  <!-- Moving Glowing Data Packets -->
+  <g filter="url(#glowBlur)">
+    <circle r="5" fill="#22d3ee">
+      <animateMotion path="M 224,186 C 246,186 246,156 270,156" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <circle r="5" fill="#10b981">
+      <animateMotion path="M 454,156 C 476,156 476,192 500,192" dur="1.6s" begin="0.35s" repeatCount="indefinite" />
+    </circle>
+    <circle r="5" fill="#f59e0b">
+      <animateMotion path="M 684,192 C 706,192 706,152 730,152" dur="1.6s" begin="0.7s" repeatCount="indefinite" />
+    </circle>
+    <circle r="5" fill="#ef4444">
+      <animateMotion path="M 914,152 C 936,152 936,184 960,184" dur="1.6s" begin="1.05s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- TIER 01: 4x RTSP / Video Feeds -->
+  <g>
+    <ellipse cx="132" cy="330" rx="76" ry="11" fill="#06b6d4" fill-opacity="0.16" />
+    <g transform="translate(40, 108)">
+      <polygon points="0,0 14,-12 198,-12 184,0" fill="#0891b2" fill-opacity="0.35" stroke="#22d3ee" stroke-width="1" />
+      <polygon points="184,0 198,-12 198,144 184,156" fill="#0e7490" fill-opacity="0.25" stroke="#06b6d4" stroke-width="1" />
+      <rect x="0" y="0" width="184" height="156" rx="10" fill="url(#glassCard)" stroke="#06b6d4" stroke-width="1.6" />
+      <rect x="14" y="14" width="60" height="20" rx="5" fill="#06b6d4" fill-opacity="0.18" />
+      <text x="44" y="28" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">TIER 01</text>
+      <text x="14" y="56" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="14.5" font-weight="800">4x RTSP / Video</text>
+      <text x="14" y="74" fill="#22d3ee" font-family="'Inter', sans-serif" font-size="14" font-weight="800">Feeds</text>
+      <line x1="14" y1="88" x2="170" y2="88" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="106" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• cam_01..cam_04 Slots</text>
+      <text x="14" y="123" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Active + 0.5Hz Standby</text>
+      <text x="14" y="140" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Synthetic Scenario Sim</text>
+      <animateTransform attributeName="transform" type="translate" values="40,108;40,102;40,108" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- TIER 02: YOLOv11n ONNX + Optical Flow -->
+  <g>
+    <ellipse cx="362" cy="312" rx="76" ry="11" fill="#10b981" fill-opacity="0.16" />
+    <g transform="translate(270, 78)">
+      <polygon points="0,0 14,-12 198,-12 184,0" fill="#059669" fill-opacity="0.35" stroke="#34d399" stroke-width="1" />
+      <polygon points="184,0 198,-12 198,144 184,156" fill="#065f46" fill-opacity="0.25" stroke="#10b981" stroke-width="1" />
+      <rect x="0" y="0" width="184" height="156" rx="10" fill="url(#glassCard)" stroke="#10b981" stroke-width="1.6" />
+      <rect x="14" y="14" width="60" height="20" rx="5" fill="#10b981" fill-opacity="0.18" />
+      <text x="44" y="28" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">TIER 02</text>
+      <text x="14" y="56" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="14.5" font-weight="800">YOLOv11n ONNX</text>
+      <text x="14" y="74" fill="#34d399" font-family="'Inter', sans-serif" font-size="14" font-weight="800">+ Optical Flow</text>
+      <line x1="14" y1="88" x2="170" y2="88" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="106" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Shared 416px Session</text>
+      <text x="14" y="123" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• ByteTrack + Collapse</text>
+      <text x="14" y="140" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Farneback Div/Entropy</text>
+      <animateTransform attributeName="transform" type="translate" values="270,78;270,84;270,78" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- TIER 03: 5-Factor Synergy Risk Engine -->
+  <g>
+    <ellipse cx="592" cy="336" rx="76" ry="11" fill="#f59e0b" fill-opacity="0.16" />
+    <g transform="translate(500, 114)">
+      <polygon points="0,0 14,-12 198,-12 184,0" fill="#d97706" fill-opacity="0.35" stroke="#fbbf24" stroke-width="1" />
+      <polygon points="184,0 198,-12 198,144 184,156" fill="#92400e" fill-opacity="0.25" stroke="#f59e0b" stroke-width="1" />
+      <rect x="0" y="0" width="184" height="156" rx="10" fill="url(#glassCard)" stroke="#f59e0b" stroke-width="1.6" />
+      <rect x="14" y="14" width="60" height="20" rx="5" fill="#f59e0b" fill-opacity="0.18" />
+      <text x="44" y="28" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">TIER 03</text>
+      <text x="14" y="56" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="14.5" font-weight="800">5-Factor Synergy</text>
+      <text x="14" y="74" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="14" font-weight="800">Risk Engine</text>
+      <line x1="14" y1="88" x2="170" y2="88" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="106" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• 15s Window + Fruin LOS</text>
+      <text x="14" y="123" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Shake &amp; FP Suppression</text>
+      <text x="14" y="140" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• 2-5m TTC + AI Advisor</text>
+      <animateTransform attributeName="transform" type="translate" values="500,114;500,108;500,114" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- TIER 04: FastAPI WebSocket Stream -->
+  <g>
+    <ellipse cx="822" cy="312" rx="76" ry="11" fill="#06b6d4" fill-opacity="0.16" />
+    <g transform="translate(730, 74)">
+      <polygon points="0,0 14,-12 198,-12 184,0" fill="#0891b2" fill-opacity="0.35" stroke="#22d3ee" stroke-width="1" />
+      <polygon points="184,0 198,-12 198,144 184,156" fill="#0e7490" fill-opacity="0.25" stroke="#06b6d4" stroke-width="1" />
+      <rect x="0" y="0" width="184" height="156" rx="10" fill="url(#glassCard)" stroke="#06b6d4" stroke-width="1.6" />
+      <rect x="14" y="14" width="60" height="20" rx="5" fill="#06b6d4" fill-opacity="0.18" />
+      <text x="44" y="28" text-anchor="middle" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">TIER 04</text>
+      <text x="14" y="56" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="14.5" font-weight="800">FastAPI</text>
+      <text x="14" y="74" fill="#22d3ee" font-family="'Inter', sans-serif" font-size="14" font-weight="800">WebSocket Stream</text>
+      <line x1="14" y1="88" x2="170" y2="88" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="106" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• /ws/stream &amp; /telemetry</text>
+      <text x="14" y="123" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• SQLite WAL Persistence</text>
+      <text x="14" y="140" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• SPA Static + Gradio UI</text>
+      <animateTransform attributeName="transform" type="translate" values="730,74;730,80;730,74" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- TIER 05: React / Three.js 3D HUD + Telegram/PDF -->
+  <g>
+    <ellipse cx="1052" cy="330" rx="76" ry="11" fill="#ef4444" fill-opacity="0.18" />
+    <g transform="translate(960, 106)">
+      <polygon points="0,0 14,-12 198,-12 184,0" fill="#dc2626" fill-opacity="0.35" stroke="#f87171" stroke-width="1" />
+      <polygon points="184,0 198,-12 198,144 184,156" fill="#991b1b" fill-opacity="0.25" stroke="#ef4444" stroke-width="1" />
+      <rect x="0" y="0" width="184" height="156" rx="10" fill="url(#glassCard)" stroke="#ef4444" stroke-width="1.6" />
+      <rect x="14" y="14" width="60" height="20" rx="5" fill="#ef4444" fill-opacity="0.18" />
+      <text x="44" y="28" text-anchor="middle" fill="#fca5a5" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="800">TIER 05</text>
+      <text x="14" y="56" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="14" font-weight="800">React / Three.js</text>
+      <text x="14" y="74" fill="#f87171" font-family="'Inter', sans-serif" font-size="13.5" font-weight="800">3D HUD + Alerts</text>
+      <line x1="14" y1="88" x2="170" y2="88" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="106" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• 3D Spatial Crowd Twin</text>
+      <text x="14" y="123" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Telegram sendPhoto Bot</text>
+      <text x="14" y="140" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">• Siren + fpdf2 Audit PDF</text>
+      <animateTransform attributeName="transform" type="translate" values="960,106;960,100;960,106" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
